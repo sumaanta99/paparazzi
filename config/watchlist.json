@@ -1,0 +1,24 @@
+{
+  "venues": [
+    {
+      "id": "REPLACE_WITH_REST_ID_FROM_SEARCH",
+      "name": "Example — replace IDs after search_restaurants_dineout",
+      "city": "bangalore",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "searchQuery": "Indiranagar",
+      "entityType": "locality",
+      "notes": "Curate real restaurant IDs from Dineout search; lat/lng must match search."
+    },
+    {
+      "id": "REPLACE_WITH_REST_ID_MUMBAI",
+      "name": "Example Mumbai",
+      "city": "mumbai",
+      "latitude": 19.076,
+      "longitude": 72.8777,
+      "searchQuery": "Bandra",
+      "entityType": "locality",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "paparazzi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Celebrity chef / pop-up tracker — Dineout anomaly watcher for Bangalore & Mumbai",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "once": "tsx src/index.ts --once",
+    "whatsapp-demo": "tsx src/index.ts --whatsapp-demo",
+    "stub:dineout": "tsx scripts/dineout-stub.ts",
+    "lint": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^22.10.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
